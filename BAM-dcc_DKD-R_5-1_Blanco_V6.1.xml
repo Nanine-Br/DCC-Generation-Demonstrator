@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--ISO/IEC 17025:2017 7.8.2.1a-->
+<dcc:digitalCalibrationCertificate
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xmlns:dcc="https://ptb.de/dcc" 
+	xmlns:si="https://ptb.de/si"
+	xmlns:ds="http://www.w3.org/2000/09/xmldsig"
+	xsi:schemaLocation="https://ptb.de/dcc file:///C:/BAM/Kalibrierung/DCC/Pt100-DCC/dcc330.xsd" 
+	schemaVersion="3.3.0-rc.1">
+	<!--xsi:schemaLocation="https://ptb.de/dcc https://ptb.de/dcc/v3.3.0-rc.1/dcc.xsd"-->
+	<!--         
+			ATTENTION! ATTENTION! ATTENTION! ATTENTION! ATTENTION! ATTENTION! ATTENTION!
+
+			This is not a real calibration certificate. It is invalid.
+			
+-->
+	<dcc:administrativeData>
+		<dcc:dccSoftware>
+			<dcc:software>
+				<dcc:name>
+					<dcc:content>{middlewareName}</dcc:content>
+				</dcc:name>
+				<dcc:release>{version}</dcc:release>
+			</dcc:software>
+		</dcc:dccSoftware>
+		<dcc:refTypeDefinitions>
+			<dcc:refTypeDefinition>
+				<dcc:name>
+					<dcc:content lang="de">Namensraum für Querschnitts-RefTypes</dcc:content>
+					<dcc:content lang="en">Namespace for Cross-Community RefTypes</dcc:content>
+				</dcc:name>
+				<dcc:description>
+					<dcc:content lang="de">Der Namensraum 'basic' beinhaltet allgemeine RefTypes die messgrößenübergreifend genutzt werden.</dcc:content>
+					<dcc:content lang="en">The 'basic' namespace contains RefTypes common for multiple communities.</dcc:content>
+				</dcc:description>
+				<dcc:namespace>basic</dcc:namespace>
+				<dcc:link>https://digilab.ptb.de/dkd/refType/vocab/index.php?tema=2</dcc:link>
+			</dcc:refTypeDefinition>
+			<dcc:refTypeDefinition>
+				<dcc:name>
+					<dcc:content lang="de">Namensraum für RefTypes der Temperaturmessgrößen</dcc:content>
+					<dcc:content lang="en">Namespace for RefTypes of the Temperature community</dcc:content>
+				</dcc:name>
+				<dcc:description>
+					<dcc:content lang="de">Der Namensraum 'temperature' beinhaltet spezifische RefTypes die für Temperaturmessgrößen genutzt werden.</dcc:content>
+					<dcc:content lang="en">The 'temperature' namespace contains RefTypes for temperature quantities.</dcc:content>
+				</dcc:description>
+				<dcc:namespace>temperature</dcc:namespace>
+				<dcc:link>https://digilab.ptb.de/dkd/refType/vocab/index.php?tema=117</dcc:link>
+			</dcc:refTypeDefinition>
+		</dcc:refTypeDefinitions>
+		<dcc:coreData>
+			<dcc:countryCodeISO3166_1>DE</dcc:countryCodeISO3166_1>
+			<dcc:usedLangCodeISO639_1>de</dcc:usedLangCodeISO639_1>
+			<dcc:usedLangCodeISO639_1>en</dcc:usedLangCodeISO639_1>
+			<dcc:mandatoryLangCodeISO639_1>de</dcc:mandatoryLangCodeISO639_1>
+			<dcc:uniqueIdentifier>{UUID}</dcc:uniqueIdentifier>		<!--ISO/IEC 17025:2017 7.8.2.1d-->
+			<dcc:identifications>
+				<dcc:identification refType="basic_certificateNumber">
+					<dcc:issuer>calibrationLaboratory</dcc:issuer>
+					<dcc:value>{calibrationID}</dcc:value>
+					<dcc:name>
+						<dcc:content lang="de">Kalibriernummer</dcc:content>
+						<dcc:content lang="en">Calibration ID</dcc:content>
+					</dcc:name>
+				</dcc:identification>
+				<dcc:identification refType="basic_certificateIdentification">
+					<dcc:issuer>calibrationLaboratory</dcc:issuer>
+					<dcc:value>{auftragsnummer}</dcc:value>		
+					<dcc:name>
+						<dcc:content lang="de">Interne Kalibrierscheinnummer</dcc:content>
+						<dcc:content lang="en">Internal certificate ID</dcc:content>
+					</dcc:name>
+				</dcc:identification>
+				<dcc:identification refType="basic_orderNumber">
+					<dcc:issuer>customer</dcc:issuer>
+					<dcc:value>{customerNo}</dcc:value>
+					<dcc:name>
+						<dcc:content lang="de">Auftrags Nr. des Auftraggebers</dcc:content>
+						<dcc:content lang="en">Order no. of certificate holder</dcc:content>
+					</dcc:name>
+				</dcc:identification>
+				<dcc:identification refType="basic_orderNumber">
+					<dcc:issuer>calibrationLaboratory</dcc:issuer>
+					<dcc:value>{eAktenNr}</dcc:value>
+					<dcc:name>
+						<dcc:content lang="de">e-Aktenzeichen</dcc:content>
+					</dcc:name>
+				</dcc:identification>
+			</dcc:identifications>
+			<dcc:receiptDate>{receiptDate}</dcc:receiptDate>		<!--ISO/IEC 17025:2017 7.8.2.1h-->
+			<dcc:beginPerformanceDate>{beginPerformanceDate}</dcc:beginPerformanceDate>		<!--ISO/IEC 17025:2017 7.8.2.1i-->
+			<dcc:endPerformanceDate>{endPerformanceDate}</dcc:endPerformanceDate>
+			<dcc:performanceLocation id="staticPerformanceLocation">laboratoryBranch</dcc:performanceLocation>	<!--ISO/IEC 17025:2017 7.8.2.1c-->
+		</dcc:coreData>
+		<dcc:items>		<!--ISO/IEC 17025:2017 7.8.2.1g-->
+			<dcc:name>
+				<dcc:content lang="de">Kalibriergegenstand</dcc:content>
+				<dcc:content lang="en">Device under test</dcc:content>
+			</dcc:name>
+			<dcc:item id="itemIndicator">
+				<dcc:name>
+					<dcc:content lang="de">Anzeigegerät</dcc:content>
+					<dcc:content lang="en">Indicator</dcc:content>
+				</dcc:name>
+				<dcc:manufacturer>
+					<dcc:name>
+						<dcc:content>{dutIndicatorManufacturer}</dcc:content>
+					</dcc:name>
+				</dcc:manufacturer>
+				<dcc:model>{dutIndicatorModel}</dcc:model>
+				<dcc:identifications>
+					<dcc:identification refType="basic_serialNumber">
+						<dcc:issuer>{dutIndicatorIDIssuer}</dcc:issuer>
+						<dcc:value>{dutIndicatorID}</dcc:value>
+						<dcc:name>
+							<dcc:content lang="de">{dutIndicatorIDDe}</dcc:content>
+							<dcc:content lang="en">{dutIndicatorIDEn}</dcc:content>
+						</dcc:name>
+					</dcc:identification>
+				</dcc:identifications>
+			</dcc:item>
+			<dcc:item id="itemProbe">
+				<dcc:name>
+					<dcc:content lang="de">Fühler</dcc:content>
+					<dcc:content lang="en">Probe</dcc:content>
+				</dcc:name>
+				<dcc:description>		
+					<dcc:name>
+						<dcc:content lang="de">Beschreibung des Temperaturfühlers</dcc:content>
+						<dcc:content lang="en">Description of temperature probe</dcc:content>
+					</dcc:name>
+					<dcc:content refType="temperature_probeType">{probeType}</dcc:content>	
+				</dcc:description>
+				<dcc:manufacturer>
+					<dcc:name>
+						<dcc:content>{dutProbeManufacturer}</dcc:content>
+					</dcc:name>
+				</dcc:manufacturer>
+				<dcc:model>{dutProbeModel}</dcc:model>
+				<dcc:identifications>
+					<dcc:identification refType="basic_marking">
+						<dcc:issuer>{probeIDIssuer}</dcc:issuer>
+						<dcc:value>{probeID}</dcc:value>
+						<dcc:name>
+							<dcc:content lang="de">Identifikation des Fühlers</dcc:content>
+							<dcc:content lang="en">Probe identification</dcc:content>
+						</dcc:name>
+					</dcc:identification>
+					<dcc:identification refType="temperature_itemProbeChannel">
+						<dcc:issuer>customer</dcc:issuer> 
+						<dcc:value>{probeChannel}</dcc:value>
+						<dcc:name>
+							<dcc:content lang="de">Angeschlossen an Kanal</dcc:content>
+							<dcc:content lang="en">Connected to channel</dcc:content>
+						</dcc:name>
+					</dcc:identification>
+				</dcc:identifications>
+				<dcc:itemQuantities>	<!--Einige der Fühlerparameter werden jetzt hier aufgeführt-->
+					<dcc:itemQuantity>
+						<dcc:name>
+							<dcc:content lang="de">Länge des Fühlers</dcc:content>
+							<dcc:content lang="en">Length of probe</dcc:content>
+						</dcc:name>
+						<si:real>
+							<si:value>{dutLength}</si:value>	<!--Achtung! in Meter-->
+							<si:unit>\metre</si:unit>
+						</si:real>
+					</dcc:itemQuantity>
+					<dcc:itemQuantity refType="temperature_itemProbeDiameter">
+						<dcc:name>
+							<dcc:content lang="de">Außendurchmesser des Fühlers</dcc:content>
+							<dcc:content lang="en">Outer diameter of probe</dcc:content>
+						</dcc:name>
+						<si:real>
+							<si:value>{dutOuterDiameter}</si:value>
+							<si:unit>\metre</si:unit>
+						</si:real>
+					</dcc:itemQuantity>
+					<dcc:itemQuantity>
+						<dcc:name>
+							<dcc:content lang="de">Kabellänge</dcc:content>
+							<dcc:content lang="en">Wire length</dcc:content>
+						</dcc:name>
+						<si:real>
+							<si:value>{probeCableLength}</si:value>
+							<si:unit>\metre</si:unit>
+						</si:real>
+					</dcc:itemQuantity>
+				</dcc:itemQuantities>
+			</dcc:item>
+		</dcc:items>
+		<dcc:calibrationLaboratory>		<!--ISO/IEC 17025:2017 7.8.2.1b-->
+			<dcc:calibrationLaboratoryCode>D-K-11075-08-00</dcc:calibrationLaboratoryCode>
+			<dcc:contact>
+				<dcc:name>
+					<dcc:content>Bundesanstalt für Materialforschung und -prüfung (BAM), Fachbereich 8.1 Sensorik, mess- und prüftechnische Verfahren</dcc:content>
+				</dcc:name>
+				<dcc:eMail>michael.melzer@bam.de</dcc:eMail>  
+				<dcc:phone>+49 30 8104-1919</dcc:phone>
+				<dcc:fax>+49 30 8104-1917</dcc:fax>
+				<dcc:location>
+					<dcc:city>Berlin</dcc:city>
+					<dcc:countryCode>DE</dcc:countryCode>
+					<dcc:postCode>12205</dcc:postCode>
+					<dcc:street>Unter den Eichen</dcc:street>
+					<dcc:streetNo>87</dcc:streetNo>
+					<dcc:further>
+						<dcc:content>www.bam.de</dcc:content>
+						<dcc:content>rrr.bam.de/RRR/Navigation/DE/Kalibrierlabor/kalibrierlabor.html</dcc:content>
+					</dcc:further>
+				</dcc:location>
+			</dcc:contact>
+		</dcc:calibrationLaboratory>
+		<dcc:respPersons>
+			<dcc:respPerson>
+				<dcc:person>
+					<dcc:name>
+						<dcc:content>B.Eng. M. Thomas</dcc:content>
+					</dcc:name>
+				</dcc:person>
+				<dcc:description>
+					<dcc:content lang="de">Durchgeführt von:</dcc:content>
+					<dcc:content lang="en">Conducted by:</dcc:content>
+				</dcc:description>
+				<dcc:role>Bearbeiter</dcc:role>
+			</dcc:respPerson>
+			<dcc:respPerson>
+				<dcc:person>
+					<dcc:name>
+						<dcc:content>Dr.rer.nat. M. Melzer</dcc:content>
+					</dcc:name>
+				</dcc:person>
+				<dcc:description>
+					<dcc:content lang="de">Freigabe durch:</dcc:content>
+					<dcc:content lang="en">Approval by:</dcc:content>
+				</dcc:description>
+				<dcc:role>Leiter des Kalibrierlaboratoriums</dcc:role>
+				<dcc:mainSigner>true</dcc:mainSigner>		<!--ISO/IEC 17025:2017 7.8.2.1o-->
+				<dcc:cryptElectronicSeal>true</dcc:cryptElectronicSeal>
+			</dcc:respPerson>
+		</dcc:respPersons>
+		<dcc:customer>		<!--ISO/IEC 17025:2017 7.8.2.1e-->
+			<dcc:name>
+				<dcc:content>{customerCompany}</dcc:content>
+				<dcc:content>{customerPerson}</dcc:content>
+			</dcc:name>
+			<dcc:eMail>{customerEmail}</dcc:eMail>
+			<dcc:location>
+				<dcc:city>{customerCity}</dcc:city>
+				<dcc:countryCode>{customerCountryCode}</dcc:countryCode>
+				<dcc:postCode>{customerPostCode}</dcc:postCode>
+				<dcc:street>{customerStreet}</dcc:street>
+				<dcc:streetNo>{customerStreetNo}</dcc:streetNo>
+			</dcc:location>
+		</dcc:customer>
+		<dcc:statements>
+			<dcc:statement refType="basic_metrologicallyTraceableToSI">
+				<dcc:convention>DAkkS-ILAC</dcc:convention>
+				<dcc:traceable>true</dcc:traceable> 
+				<dcc:norm>ISO/IEC 17025:2017</dcc:norm>
+				<dcc:reference>7.8.4.1c</dcc:reference>
+				<dcc:link>https://www.iso.org/obp/ui/fr/#iso:std:iso-iec:17025:ed-3:v1:en</dcc:link>
+				<dcc:declaration>
+					<dcc:content lang="de"> Dieser Kalibrierschein dokumentiert die metrologische Rückführbarkeit 
+											auf nationale Normale zur Darstellung der Einheiten 
+											in Übereinstimmung mit dem Internationalen Einheitensystem (SI).
+											Die DAkkS ist Unterzeichner der multilateralen Übereinkommen 
+											der European co-operation for Accreditation (EA)
+											und der International Laboratory Accreditation Cooperation (ILAC) 
+											zur gegenseitigen Anerkennung der Kalibrierscheine.
+					</dcc:content>
+					<dcc:content lang="en"> This calibration certificate documents the metrological traceability 
+											to national standards, which realize the units of measurement 
+											according to the International System of Units (SI).
+											The DAkkS is signatory to the multilateral agreements 
+											of the European co-operation for Accreditation (EA) 
+											and of the International Laboratory Accreditation Cooperation (ILAC) 
+											for the mutual recognition of calibration certificates.
+					</dcc:content>
+				</dcc:declaration>
+				<dcc:valid>true</dcc:valid>
+			</dcc:statement>
+			<dcc:statement> 
+				<dcc:norm>ISO/IEC 17025:2017</dcc:norm>
+				<dcc:reference>7.8.2.1l</dcc:reference>
+				<dcc:link>https://www.iso.org/obp/ui/fr/#iso:std:iso-iec:17025:ed-3:v1:en</dcc:link>
+				<dcc:declaration>
+					<dcc:content lang="de">Die hier berichteten Ergebnisse beziehen sich nur auf die kalibrierten Gegenstände.</dcc:content>
+					<dcc:content lang="en">The presented results relate only to the items calibrated.</dcc:content>
+				</dcc:declaration>
+			</dcc:statement>
+			<dcc:statement refType="basic_recalibration">
+				<dcc:norm>ISO/IEC 17025:2017</dcc:norm>
+				<dcc:reference>7.8.4.3</dcc:reference>
+				<dcc:link>https://www.iso.org/obp/ui/fr/#iso:std:iso-iec:17025:ed-3:v1:en</dcc:link>
+				<dcc:declaration>
+					<dcc:content lang="de">Für die Einhaltung einer angemessenen Frist zur Wiederholung der Kalibrierung ist der Benutzer verantwortlich.</dcc:content>
+					<dcc:content lang="en">The user is obliged to have the object recalibrated at appropriate intervals.</dcc:content>
+				</dcc:declaration>
+				<dcc:valid>false</dcc:valid>	<!--noch zu klären-->
+			</dcc:statement>
+			<dcc:statement>
+				<dcc:norm>ISO/IEC 17025:2017</dcc:norm>
+				<dcc:reference>7.8.2.1 NOTE</dcc:reference>
+				<dcc:link>https://www.iso.org/obp/ui/fr/#iso:std:iso-iec:17025:ed-3:v1:en</dcc:link>
+				<dcc:declaration>
+					<dcc:content lang="de"> Auszüge oder Änderungen Dieses Kalibrierscheins bedürfen der Genehmigung des ausstellenden Kalibrierlaboratoriums.</dcc:content>
+					<dcc:content lang="en"> This calibration certificate may not be reproduced other than in full 
+											except with the permission of the issuing laboratory.</dcc:content>
+					<dcc:content lang="de"> Dieser Kalibrierschein hat ohne ein digital verifiziertes Siegel keine Gültigkeit.</dcc:content>
+					<dcc:content lang="en"> This calibration certificate is not valid without a digitally verified seal.</dcc:content>
+				</dcc:declaration>
+			</dcc:statement>
+			<dcc:statement refType="basic_membership">	<!--noch nicht im TemaTres-->
+				<dcc:name>
+					<dcc:content lang="de">Mitgliedschaft DKD</dcc:content>
+					<dcc:content lang="en">Membership DKD</dcc:content>
+				</dcc:name>
+				<dcc:declaration>
+					<dcc:content lang="de">Mitglied im Deutschen Kalibrierdienst (DKD)</dcc:content>
+					<dcc:content lang="en">Member of the Deutscher Kalibrierdienst (DKD)</dcc:content>
+				</dcc:declaration>
+			</dcc:statement>
+			<dcc:statement refType="basic_validityRange">	<!--noch nicht im TemaTres-->
+				<dcc:declaration>
+					<dcc:content lang="de">Die Kalibrierung erfolgte im Temperaturbereich von:</dcc:content>
+					<dcc:content lang="en">The calibration was performed within the following temperature range:</dcc:content>
+				</dcc:declaration>
+				<dcc:data>
+					<dcc:quantity refType="basic_minimum">
+						<dcc:name>
+							<dcc:content lang="de">Unteres Limit</dcc:content>
+							<dcc:content lang="en">Lower limit</dcc:content>
+						</dcc:name>
+						<si:hybrid>
+							<si:real>
+								<si:value>{refLowerK}</si:value>
+								<si:unit>\kelvin</si:unit>
+							</si:real>
+							<si:real>
+								<si:value>{refLowerC}</si:value>
+								<si:unit>\degreecelsius</si:unit>
+							</si:real>
+						</si:hybrid>
+					</dcc:quantity>
+					<dcc:quantity refType="basic_maximum">
+						<dcc:name>
+							<dcc:content lang="de">Oberes Limit</dcc:content>
+							<dcc:content lang="en">Upper limit</dcc:content>
+						</dcc:name>
+						<si:hybrid>
+							<si:real>
+								<si:value>{refUpperK}</si:value>
+								<si:unit>\kelvin</si:unit>
+							</si:real>
+							<si:real>
+								<si:value>{refUpperC}</si:value>
+								<si:unit>\degreecelsius</si:unit>
+							</si:real>
+						</si:hybrid>
+					</dcc:quantity>
+				</dcc:data>
+			</dcc:statement>
+			<dcc:statement refId="staticPerformanceLocation">	<!--ISO/IEC 17025:2017 7.8.2.1c-->	<!--Obsolet mit Schema v3.3.0-->
+				<dcc:declaration> 
+					<dcc:content lang="de">Die Messungen wurden in den Räumen des Kalibrierlaboratoriums durchgeführt.</dcc:content>
+					<dcc:content lang="en">The measurements were conducted within the premises of the calibration laboratory.</dcc:content>
+				</dcc:declaration>
+				<dcc:location>
+					<dcc:building>50</dcc:building>
+					<dcc:room>171</dcc:room>
+				</dcc:location>
+			</dcc:statement>
+		</dcc:statements>
+	</dcc:administrativeData>
+	<dcc:measurementResults>
+		<dcc:measurementResult>
+			<dcc:name>
+				<dcc:content lang="de">Kalibrierung eines Widerstandsthermometers</dcc:content>
+				<dcc:content lang="en">Calibration of a resistance thermometer</dcc:content>
+			</dcc:name>
+			<dcc:usedMethods>		<!--ISO/IEC 17025:2017 7.8.2.1f-->
+				<dcc:usedMethod refType="basic_calibrationMethod">
+					<dcc:name>
+						<dcc:content lang="de">Kalibrierverfahren</dcc:content>
+						<dcc:content lang="en">Calibration procedure</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">	Die Kalibrierung erfolgte im Vergleichsverfahren, gemäß der unten aufgeführten Verfahrensbeschreibung.</dcc:content>
+						<dcc:content lang="en"> According to the method description referenced below, the object was calibrated comparing the indicated values 
+												of the calibration object and the values from the reference thermometer.</dcc:content>												
+					</dcc:description>
+					<dcc:norm>DKD-R 5-1:2023-11</dcc:norm>
+					<!--<dcc:link>https://doi.org/10.7795/550.20231207</dcc:link>-->
+				</dcc:usedMethod>
+				<dcc:usedMethod refType="temperature_conversionProcedure">
+					<dcc:name>
+						<dcc:content lang="de">Umrechnungsvorschrift</dcc:content>
+						<dcc:content lang="en">Conversion procedure</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">	Aus den gemessenen Widerstandswerten wurden die entsprechenden Temperaturwerte
+												gemäß der untenstehnden Vorschrift ermittelt und den Temperatur-Referenzwerten gegenübergestellt.</dcc:content>
+						<dcc:content lang="en"> Temperatur values assigned to the measured resistance values  
+												according to the rule given below are represented and compared to the reference values.</dcc:content>												
+					</dcc:description>
+					<dcc:norm>EN IEC 60751:2022</dcc:norm>
+					<dcc:reference>4.2</dcc:reference>
+					<!--<dcc:link>XXX</dcc:link>-->
+				</dcc:usedMethod>
+				<dcc:usedMethod id="inputValue">	
+					<dcc:name>
+						<dcc:content lang="de">Bestimmung des Eingangswertes</dcc:content>
+						<dcc:content lang="en">Determination of the inputValue</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">	Als Eingangswert wurde der Fühlerwiderstand am Eispunkt gemessen.</dcc:content>
+						<dcc:content lang="en"> As the input value, the resistance of the probe was measured at the ice point.</dcc:content>
+					</dcc:description>
+					<dcc:norm>DKD-R 5-1:2023-11</dcc:norm>
+					<dcc:reference>6</dcc:reference>
+					<dcc:link>https://doi.org/10.7795/550.20231207</dcc:link>
+				</dcc:usedMethod>
+				<dcc:usedMethod id="selfHeating">	<!--ISO/IEC 17025:2017 7.8.2.1n-->
+					<dcc:name>
+						<dcc:content lang="de">Bestimmung der Eigenerwärmung</dcc:content>
+						<dcc:content lang="en">Determination of self-heating</dcc:content>
+					</dcc:name>
+					<dcc:description>	
+						<dcc:content lang="de">	Der Einfluss der Eigenerwärmung für den Temperaturfühler wurde nicht untersucht.
+												Er kann einen zusätzlichen Messunsicherheitsbeitrag von bis zu 30 mK (k=2) liefern.
+												Dieser Beitrag ist in der angegebenen erweiterten Messunsicherheit enthalten.</dcc:content>
+						<dcc:content lang="en"> The influence of self-heating for the thermal sensor was not investigated.
+												It can provide an additional measurement uncertainty contribution of up to 30 mK (k=2).
+												This contribution is included in the expanded measurement uncertainty.</dcc:content>
+					</dcc:description>
+					<dcc:norm>DKD-R 5-1:2023-11</dcc:norm>
+					<dcc:reference>8.8</dcc:reference>
+					<!--<dcc:link>https://doi.org/10.7795/550.20231207</dcc:link>-->
+				</dcc:usedMethod>
+				<dcc:usedMethod id="measuringCurrent">  	<!--ISO/IEC 17025:2017 7.8.2.1n-->
+					<dcc:name>
+						<dcc:content lang="de">Verwendeter Messstrom</dcc:content>
+						<dcc:content lang="en">Measuring current used</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">Der Messstrom bei der Widerstandsmessung (Ieff) betrug 0.7 mA (1 mA mit Tastgrad 0.5).</dcc:content>	
+						<dcc:content lang="en">The current (RMS) during the resistance measurement was 0.7 mA.</dcc:content>
+					</dcc:description>
+					<dcc:norm>DKD-R 5-1:2023-11</dcc:norm>
+					<dcc:reference>8.4</dcc:reference>
+					<!--<dcc:link>https://doi.org/10.7795/550.20231207</dcc:link>-->
+				</dcc:usedMethod>
+				<dcc:usedMethod id="hysteresis">  	<!--ISO/IEC 17025:2017 7.8.2.1n-->
+					<dcc:name>
+						<dcc:content lang="de">Bestimmung der Hysterese</dcc:content>
+						<dcc:content lang="en">Hysteresis determination</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">	Der Einfluss der Hysterese wurde experimentell nicht ermittelt.
+												Es ist davon auszugehen, dass dieser im Temperaturbereich der Kalibrierung bis zu {einflussHystereseValue} K betragen kann,	
+												sofern die Messungen nicht durchgehend in der angegebenen Temperaturmesspunkt-Reihenfolge durchgeführt werden.
+												Dabei ist der größte Einfluss in der Mitte des Temperaturbereichs zu erwarten.
+												Die Hysterese ist in der ausgewiesenen Messunsicherheit nicht berücksichtigt.</dcc:content> 
+						<dcc:content lang="en"> The influence of the hysteresis was not determined experimentally, it is expected to have an additional contribution 
+												of up to {einflussHystereseValue} K to the measurement uncertainty, for the temperature range of this calibration, 
+												in case the measurements are not performed in the same order of temperature setpoints. 
+												The lagest contribution is expected to be in the center of the temperature range.
+												The hysteresis is not considered in the measurement uncertainty stated.</dcc:content>
+					</dcc:description>
+					<dcc:norm>DKD-R 5-1:2023-11</dcc:norm>
+					<dcc:reference>8.10</dcc:reference>
+					<!--<dcc:link>https://doi.org/10.7795/550.20231207</dcc:link>-->
+				</dcc:usedMethod>
+				<dcc:usedMethod refType="temperature_thermostatUsed">
+					<dcc:name>
+						<dcc:content>Thermostat</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">Die Kalibrierung wurde in einem {thermostat} durchgeführt.</dcc:content>
+						<dcc:content lang="en">The calibration was carried out in a {thermostatEn}.</dcc:content>
+					</dcc:description>
+					<dcc:norm>DKD-R 5-1:2023-11</dcc:norm>
+					<dcc:reference>7</dcc:reference>
+					<!--<dcc:link>https://doi.org/10.7795/550.20231207</dcc:link>-->
+				</dcc:usedMethod>
+				<dcc:usedMethod id="totalSampleTime">
+					<dcc:name>
+						<dcc:content lang="de">Gesamtaufnahmezeit pro Temperatur</dcc:content>
+						<dcc:content lang="en">Total recording time per temperature</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">	Die Messungen erfolgten, nach Temperaturstabilisierung am jeweiligen Kalibrierpunkt, über einen Zeitraum von {totalSampleTimeMinutes} Minuten.</dcc:content>	<!--Messzeit in min. einfügen (de&en)-->
+						<dcc:content lang="en"> The measurements were made after temperature stabilization at the respective calibration point, over a period of {totalSampleTimeMinutes} minutes.</dcc:content>
+					</dcc:description>
+				</dcc:usedMethod>
+				<dcc:usedMethod id="numberOfSamples">
+					<dcc:name>
+						<dcc:content lang="de">Anzahl der Einzelmessungen des Kalibriergegenstandes pro Temperatur</dcc:content>
+						<dcc:content lang="en">Number of individual measurements of the DUT for each temperature</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">	Die angegebenen Messwerte stellen jeweils einen Mittelwert aus {numberOfSamples} Einzelmessungen dar.</dcc:content>	<!--Anzahl einfügen falls vorhaben, andernfalls gesamten Block <dcc:usedMethod id="numberOfSamples" refType="temperature_numberOfSamples"> entfernen-->
+						<dcc:content lang="en"> The stated Temperature values represent a mean from {numberOfSamples} single measurements.</dcc:content>		<!--Englisch equivalent-->
+					</dcc:description>
+				</dcc:usedMethod>
+				<dcc:usedMethod refType="basic_methodMeasurementUncertainty">
+					<dcc:name>
+						<dcc:content lang="de">Messunsicherheit</dcc:content>
+						<dcc:content lang="en">Measurement uncertainty</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de"> Angegeben ist die erweiterte Messunsicherheit, die sich aus der Standardmessunsicherheit 
+												durch Multiplikation mit dem Erweiterungsfaktor k=2 ergibt. Sie wurde gemäß der unten aufgeführten Vorschrift ermittelt. 
+												Der Wert der Messgröße liegt mit einer Wahrscheinlichkeit von 95 % im zugeordneten Werteintervall.</dcc:content>
+						<dcc:content lang="en"> The reported expanded uncertainty is stated as the standard uncertainty multiplied by a coverage factor k=2. 
+												The coverage factor k=2 for a normal distribution corresponds to a coverage probability of approx. 95 %.</dcc:content>
+					</dcc:description>
+					<dcc:norm>EA-4/02 M:2022</dcc:norm>
+					<!--<dcc:link></dcc:link>-->
+				</dcc:usedMethod>
+			</dcc:usedMethods>
+			<dcc:usedSoftware>
+				<dcc:software>
+					<dcc:name>
+						<dcc:content>HP3458A-neu_RefAuswahl.vi</dcc:content>
+					</dcc:name>
+					<dcc:release>2020-08-25</dcc:release>
+				</dcc:software>
+			</dcc:usedSoftware>
+			<dcc:measuringEquipments>
+				<dcc:measuringEquipment refType="basic_measurementStandardUsed">
+					<dcc:name>
+						<dcc:content lang="de">Pt 100 Normal</dcc:content>
+						<dcc:content lang="en">Pt 100 standard</dcc:content>
+					</dcc:name>
+					<dcc:manufacturer>
+						<dcc:name>
+							<dcc:content>Isotech</dcc:content>
+						</dcc:name>
+					</dcc:manufacturer>
+					<dcc:model>935-14-61</dcc:model>
+					<dcc:identifications>
+						<dcc:identification refType="basic_serialNumber">
+							<dcc:issuer>manufacturer</dcc:issuer>
+							<dcc:value>18094/1</dcc:value>
+							<dcc:name>
+								<dcc:content lang="de">Serien Nr.</dcc:content>
+								<dcc:content lang="en">Serial no.</dcc:content>
+							</dcc:name>
+						</dcc:identification>
+					</dcc:identifications>
+				</dcc:measuringEquipment>
+				<dcc:measuringEquipment refType="basic_measurementStandardUsed">
+					<dcc:name>
+						<dcc:content lang="de">Digitalmultimeter</dcc:content>
+						<dcc:content lang="en">Digital multimeter</dcc:content>
+					</dcc:name>
+					<dcc:manufacturer>
+						<dcc:name>
+							<dcc:content>HP</dcc:content>
+						</dcc:name>
+					</dcc:manufacturer>
+					<dcc:model>3458A</dcc:model>
+					<dcc:identifications>
+						<dcc:identification refType="basic_serialNumber">
+							<dcc:issuer>manufacturer</dcc:issuer>
+							<dcc:value>2823A11406</dcc:value>
+							<dcc:name>
+								<dcc:content lang="de">Serien Nr.</dcc:content>
+								<dcc:content lang="en">Serial no.</dcc:content>
+							</dcc:name>
+						</dcc:identification>
+					</dcc:identifications>
+				</dcc:measuringEquipment>
+				<dcc:measuringEquipment refType="temperature_acquisitionUnitForItem">
+					<dcc:name>
+						<dcc:content lang="de">Digitalmultimeter</dcc:content>
+						<dcc:content lang="en">Digital multimeter</dcc:content>
+					</dcc:name>
+					<dcc:manufacturer>
+						<dcc:name>
+							<dcc:content>HP</dcc:content>
+						</dcc:name>
+					</dcc:manufacturer>
+					<dcc:model>3458A</dcc:model>
+					<dcc:identifications>
+						<dcc:identification refType="basic_serialNumber">
+							<dcc:issuer>manufacturer</dcc:issuer>
+							<dcc:value>2823A14074</dcc:value>
+							<dcc:name>
+								<dcc:content lang="de">Serien Nr.</dcc:content>
+								<dcc:content lang="en">Serial no.</dcc:content>
+							</dcc:name>
+						</dcc:identification>
+					</dcc:identifications>
+				</dcc:measuringEquipment>
+			</dcc:measuringEquipments>
+			<dcc:influenceConditions>		<!--ISO/IEC 17025:2017 7.8.4.1b-->
+				<dcc:influenceCondition refType="temperature_immersionDepth">		<!--ISO/IEC 17025:2017 7.8.2.1n-->
+					<dcc:name>
+						<dcc:content lang="de">Eintauchtiefe im Themostaten</dcc:content>
+						<dcc:content lang="en">Immersion depth in the thermostat</dcc:content>
+					</dcc:name>
+					<dcc:data>
+						<dcc:quantity>
+							<dcc:name>
+								<dcc:content lang="de">Die Eintauchtiefe des Fühlers im Thermostaten während der Kalibrierung betrug ca.:</dcc:content>
+								<dcc:content lang="en">The Immersion depth of the probe into the calibrator was about:</dcc:content>
+							</dcc:name>
+							<si:real>
+								<si:value>{immersionDepth}</si:value>
+								<si:unit>\metre</si:unit>
+							</si:real>
+						</dcc:quantity>
+					</dcc:data>
+				</dcc:influenceCondition>
+				<dcc:influenceCondition refType="basic_temperature">
+					<dcc:name>
+						<dcc:content lang="de">Umgebungsbedingung Temperatur</dcc:content>
+						<dcc:content lang="en">Environmental condition temperature</dcc:content>
+					</dcc:name>
+					<dcc:data>
+						<dcc:quantity refType="basic_minimum">
+							<dcc:name>
+								<dcc:content lang="de">Temperatur min</dcc:content>
+								<dcc:content lang="en">temperature min</dcc:content>
+							</dcc:name>
+							<si:hybrid>
+								<si:real>
+									<si:value>294.65</si:value>
+									<si:unit>\kelvin</si:unit>
+								</si:real>
+								<si:real>
+									<si:value>21.5</si:value>
+									<si:unit>\degreecelsius</si:unit>
+								</si:real>
+							</si:hybrid>
+						</dcc:quantity>
+						<dcc:quantity refType="basic_maximum">
+							<dcc:name>
+								<dcc:content lang="de">Temperatur max</dcc:content>
+								<dcc:content lang="en">temperature max</dcc:content>
+							</dcc:name>
+							<si:hybrid>
+								<si:real>
+									<si:value>297.65</si:value>
+									<si:unit>\kelvin</si:unit>
+								</si:real>
+								<si:real>
+									<si:value>24.5</si:value>
+									<si:unit>\degreecelsius</si:unit>
+								</si:real>
+							</si:hybrid>
+						</dcc:quantity>
+					</dcc:data>
+				</dcc:influenceCondition>
+				<dcc:influenceCondition refType="basic_humidityRelative">
+					<dcc:name>
+						<dcc:content lang="de">Umgebungsbedingung relative Luftfeuchte</dcc:content>
+						<dcc:content lang="en">Environmental condition relative humidity</dcc:content>
+					</dcc:name>
+					<dcc:data>
+						<dcc:quantity refType="basic_minimum">
+							<dcc:name>
+								<dcc:content lang="de">Feuchte min</dcc:content>
+								<dcc:content lang="en">humidity min</dcc:content>
+							</dcc:name>
+							<si:hybrid>
+								<si:real>
+									<si:value>{humidityMin}</si:value>
+									<si:unit>\one</si:unit>
+								</si:real>
+								<si:real>
+									<si:value>{humidityMinPercent}</si:value>	<!--Soll jetzt auch in Prozent angegeben werden (also einfach aus \one umrechnen)-->
+									<si:unit>\percent</si:unit>
+								</si:real>
+							</si:hybrid>
+						</dcc:quantity>
+						<dcc:quantity refType="basic_maximum">
+							<dcc:name>
+								<dcc:content lang="de">Feuchte max</dcc:content>
+								<dcc:content lang="en">humidity max</dcc:content>
+							</dcc:name>
+							<si:hybrid>
+								<si:real>
+									<si:value>{humidityMax}</si:value>
+									<si:unit>\one</si:unit>
+								</si:real>
+								<si:real>
+									<si:value>{humidityMaxPercent}</si:value>	<!--Soll jetzt auch in Prozent angegeben werden (also einfach aus \one umrechnen)-->
+									<si:unit>\percent</si:unit>
+								</si:real>
+							</si:hybrid>
+						</dcc:quantity>
+					</dcc:data>
+				</dcc:influenceCondition>
+			</dcc:influenceConditions>
+			<dcc:results>		<!--ISO/IEC 17025:2017 7.8.2.1m-->
+				<dcc:result>
+					<dcc:name>
+						<dcc:content lang="de">Ergebnisse der Voruntersuchungen</dcc:content>
+						<dcc:content lang="en">Results of the initial inspections</dcc:content>
+					</dcc:name>
+					<dcc:data>
+						<dcc:quantity refId="inputValue" refType="temperature_inputValue">
+							<dcc:name>
+								<dcc:content lang="de">Eingangswert</dcc:content>
+								<dcc:content lang="en">Input value</dcc:content>
+							</dcc:name>
+							<si:real>
+								<si:value>{probeInputValue}</si:value>
+								<si:unit>{probeInputValueUnit}</si:unit>
+							</si:real>
+							<dcc:measurementMetaData>
+								<dcc:metaData>
+									<dcc:traceable>false</dcc:traceable>
+								</dcc:metaData>
+							</dcc:measurementMetaData>
+						</dcc:quantity>
+					</dcc:data>
+				</dcc:result>
+				<dcc:result>
+					<dcc:name>
+						<dcc:content lang="de">Ergebnisse der Kalibrierung</dcc:content>
+						<dcc:content lang="en">Results of calibration</dcc:content>
+					</dcc:name>
+					<dcc:description>
+						<dcc:content lang="de">Es sind die Mittelwerte der jeweiligen Kalibriermessung in der Reihenfolge der Kalibrierungen angegeben.</dcc:content>
+						<dcc:content lang="en">The respective means of the measurement values are provided in the order of the calibration sequence.</dcc:content>
+					</dcc:description>
+					<dcc:data>
+						<dcc:list refType="basic_1IndexTable">
+							<dcc:description>
+								<dcc:content lang="de">Temperatur</dcc:content>
+								<dcc:content lang="en">Temperature</dcc:content>
+							</dcc:description>
+							<dcc:dateTimeXMLList>{referenceDateTime}</dcc:dateTimeXMLList>
+							<dcc:quantity refType="basic_referenceValue basic_arithmeticMean temperature_ITS-90 basic_TableIndex0">
+								<dcc:name>
+									<dcc:content lang="de">Referenzwertwerte</dcc:content>
+									<dcc:content lang="en">Reference values</dcc:content>
+								</dcc:name>
+								<si:hybrid>
+									<si:realListXMLList>
+										<si:valueXMLList>{referenceValuesK}</si:valueXMLList>
+										<si:unitXMLList>\kelvin</si:unitXMLList>
+									</si:realListXMLList>
+									<si:realListXMLList>
+										<si:valueXMLList>{referenceValuesC}</si:valueXMLList>
+										<si:unitXMLList>\degreecelsius</si:unitXMLList>
+									</si:realListXMLList>
+								</si:hybrid>
+							</dcc:quantity>
+							<dcc:quantity refType="basic_measuredValue basic_arithmeticMean">
+								<dcc:name>
+									<dcc:content lang="de">Messwert (Widerstand)</dcc:content>
+									<dcc:content lang="en">Measured value (resistance)</dcc:content>
+								</dcc:name>
+								<dcc:description>
+									<dcc:content>HP3458A</dcc:content>
+								</dcc:description>
+								<si:realListXMLList>
+									<si:valueXMLList>{measurementValuesR}</si:valueXMLList>
+									<si:unitXMLList>\ohm</si:unitXMLList>
+								</si:realListXMLList>
+								<dcc:measurementMetaData>	
+									<dcc:metaData refId="measuringCurrent">
+										<dcc:data>
+											<dcc:quantity refType="temperature_measuringCurrent">
+												<si:realListXMLList>
+													<si:valueXMLList>0.0007</si:valueXMLList>
+													<si:unitXMLList>\ampere</si:unitXMLList>
+												</si:realListXMLList>
+											</dcc:quantity>
+											<dcc:quantity refType="temperature_measuringCurrentWaveForm">
+												<dcc:noQuantity>
+													<dcc:name>
+														<dcc:content lang="de">Wellenform des Messstroms (DC, rect, sine)</dcc:content>
+														<dcc:content lang="en">Waveform of measuring current (DC, rect, sine)</dcc:content>
+													</dcc:name>
+													<dcc:content>rect</dcc:content>
+												</dcc:noQuantity>
+											</dcc:quantity>
+										</dcc:data>
+									</dcc:metaData>
+									<dcc:metaData refId="numberOfSamples">
+										<dcc:data>
+											<dcc:quantity refType="temperature_numberOfSamples">
+												<si:realListXMLList>
+													<si:valueXMLList>{numberOfSamples}</si:valueXMLList>
+													<si:unitXMLList>\one</si:unitXMLList>
+												</si:realListXMLList>
+											</dcc:quantity>
+										</dcc:data>
+									</dcc:metaData>
+								</dcc:measurementMetaData>
+							</dcc:quantity>
+							<dcc:quantity refId="itemIndicator" refType="basic_measuredValue temperature_ITS-90"> 
+								<dcc:name>
+									<dcc:content lang="de">Anzeigewerte</dcc:content>  
+									<dcc:content lang="en">Indicated values</dcc:content>  
+								</dcc:name>
+								<si:hybrid>
+									<si:realListXMLList>
+										<si:valueXMLList>{measurementValuesK}</si:valueXMLList>
+										<si:unitXMLList>\kelvin</si:unitXMLList>
+									</si:realListXMLList>
+									<si:realListXMLList>
+										<si:valueXMLList>{measurementValuesC}</si:valueXMLList>
+										<si:unitXMLList>\degreecelsius</si:unitXMLList>
+									</si:realListXMLList>
+								</si:hybrid>
+							</dcc:quantity>
+							<dcc:quantity refType="temperature_itemTemperatureConverted temperature_ITS-90"> 
+								<dcc:name>
+									<dcc:content lang="de">Konvertierte Temperaturwerte</dcc:content>  
+									<dcc:content lang="en">Converted temperature values</dcc:content>  
+								</dcc:name>
+								<si:hybrid>
+									<si:realListXMLList>
+										<si:valueXMLList>{measurementValuesK}</si:valueXMLList>
+										<si:unitXMLList>\kelvin</si:unitXMLList>
+									</si:realListXMLList>
+									<si:realListXMLList>
+										<si:valueXMLList>{measurementValuesC}</si:valueXMLList>
+										<si:unitXMLList>\degreecelsius</si:unitXMLList>
+									</si:realListXMLList>
+								</si:hybrid>
+							</dcc:quantity>
+							<dcc:quantity refType="basic_measurementError">
+								<dcc:name>
+									<dcc:content lang="de">Abweichung</dcc:content>
+									<dcc:content lang="en">Deviation</dcc:content>
+								</dcc:name>
+								<si:realListXMLList>
+									<si:valueXMLList>{measurementDeviation}</si:valueXMLList>
+									<si:unitXMLList>\kelvin</si:unitXMLList>
+									<si:expandedUncXMLList>		<!--ISO/IEC 17025:2017 7.8.4.1a-->	
+										<si:uncertaintyXMLList>{measurementUncertainty}</si:uncertaintyXMLList>
+										<si:coverageFactorXMLList>2</si:coverageFactorXMLList>
+										<si:coverageProbabilityXMLList>0.95</si:coverageProbabilityXMLList>
+										<si:distributionXMLList>normal</si:distributionXMLList>
+									</si:expandedUncXMLList>
+								</si:realListXMLList>
+								<dcc:measurementMetaData>
+									<dcc:metaData refId="selfHeating" refType="temperature_selfHeating"> 
+										<dcc:valid>false</dcc:valid>
+										<dcc:data>
+											<dcc:quantity>	
+												<dcc:name>
+													<dcc:content lang="de">Standardunsicherheit der Eigenerwärmung</dcc:content>
+													<dcc:content lang="en">Standard uncertainty of self-heating</dcc:content>
+												</dcc:name>
+												<si:realListXMLList>
+													<si:valueXMLList>NaN</si:valueXMLList>
+													<si:unitXMLList>\kelvin</si:unitXMLList>
+													<si:measurementUncertaintyUnivariateXMLList>
+														<si:standardMUXMLList>	
+															<si:valueStandardMUXMLList>0.017</si:valueStandardMUXMLList>
+															<si:distributionXMLList>uniform</si:distributionXMLList>
+														</si:standardMUXMLList>
+													</si:measurementUncertaintyUnivariateXMLList>
+												</si:realListXMLList>
+											</dcc:quantity>
+										</dcc:data>
+									</dcc:metaData>
+									<dcc:metaData refId="hysteresis" refType="temperature_hysteresis">
+										<dcc:validXMLList>false false</dcc:validXMLList>	<!--Erstes Element: der Einfluss der Hysterese wurde nicht experimentell bestimmt (also pauschal abgeschätzt) zweites Element: der Einfluss der Hysterese ist nicht in der ausgewiesenen MU enthalten (muss im Expertenbericht so definiert werden)-->
+										<dcc:data>
+											<dcc:quantity> 
+												<dcc:name>
+													<dcc:content lang="de">Standardunsicherheit der Hysterese</dcc:content>
+													<dcc:content lang="en">Standard uncertainty of hysteresis</dcc:content>
+												</dcc:name>
+												<si:realListXMLList>
+													<si:valueXMLList>NaN</si:valueXMLList>
+													<si:unitXMLList>\kelvin</si:unitXMLList>
+													<si:measurementUncertaintyUnivariateXMLList>
+														<si:standardMUXMLList>
+															<si:valueStandardMUXMLList>{uncertaintyHysteresisValue}</si:valueStandardMUXMLList>
+															<si:distributionXMLList>uniform</si:distributionXMLList>
+														</si:standardMUXMLList>
+													</si:measurementUncertaintyUnivariateXMLList>
+												</si:realListXMLList>
+											</dcc:quantity>
+										</dcc:data>
+									</dcc:metaData>
+								</dcc:measurementMetaData>
+							</dcc:quantity>
+							<dcc:measurementMetaData>	
+								<dcc:metaData>
+									<dcc:data>
+										<dcc:quantity refId="totalSampleTime" refType="temperature_totalSampleTime">
+											<si:realListXMLList>
+												<si:valueXMLList>{totalSampleTime}</si:valueXMLList>
+												<si:unitXMLList>\second</si:unitXMLList>
+											</si:realListXMLList>
+										</dcc:quantity>
+									</dcc:data>
+								</dcc:metaData>
+							</dcc:measurementMetaData>
+						</dcc:list>
+					</dcc:data>
+				</dcc:result>
+			</dcc:results>
+		</dcc:measurementResult>
+	</dcc:measurementResults>
+</dcc:digitalCalibrationCertificate>	<!--ISO/IEC 17025:2017 7.8.2.1d-->
